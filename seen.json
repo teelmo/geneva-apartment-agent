@@ -1,19 +1,4 @@
 {
-"491989b9652a8b8b": {
-"first_seen": "2026-08-01",
-"url": "https://flatfox.ch/en/flat/rue-de-la-poterie-2-1202-geneve/85908621/",
-"price": 2668.0
-},
-"3edba5c02123be92": {
-"first_seen": "2026-08-01",
-"url": "https://flatfox.ch/en/flat/rue-sigismond-thalberg-6-8-1201-geneve/86231563/",
-"price": 3425.0
-},
-"70d2d4dc54f37c28": {
-"first_seen": "2026-08-01",
-"url": "https://flatfox.ch/en/flat/avenue-de-chatelaine-85-1219-chatelaine/85899824/",
-"price": 2630.0
-},
 "9864f35202ccbc1b": {
 "first_seen": "2026-08-02",
 "url": "https://flatfox.ch/en/flat/1205-geneve/86233831/",
@@ -7633,5 +7618,75 @@
 "first_seen": "2026-11-28",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/les-acacias/for-u-relocation-sarl-810/bel-appartement-traversant-35p-deux-balcons-1619448",
 "price": 2190.0
+},
+"d810e412cc50debc": {
+"first_seen": "2026-11-29",
+"url": "https://flatfox.ch/en/flat/1205-genf/86590905/",
+"price": 1170.0
+},
+"443da9b15835befa": {
+"first_seen": "2026-11-29",
+"url": "https://flatfox.ch/en/flat/chemin-de-grange-canal-23-1208-genf/86590381/",
+"price": 2655.0
+},
+"51b7801fb34bd4bc": {
+"first_seen": "2026-11-29",
+"url": "https://flatfox.ch/en/flat/chantepoulet-1201-genf/86590380/",
+"price": 3360.0
+},
+"f92b774cb4701c8a": {
+"first_seen": "2026-11-29",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/n20-immobilier-sarl-2874/bel-appartement-familial-5-pieces-1622086",
+"price": 3000.0
+},
+"bc1063f6c0a3cc71": {
+"first_seen": "2026-11-29",
+"url": "https://flatfox.ch/en/flat/1293-bellevue/86590518/",
+"price": 650.0
+},
+"272b5dc0a2d25779": {
+"first_seen": "2026-11-29",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/avully/mh-reloc-3036/louer-appartement-5-pieces-avully-chf-2670-charges-comprises-1620689",
+"price": 2670.0
+},
+"bd4f30a9e968a7bf": {
+"first_seen": "2026-11-29",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/home-location-1878/grand-beau-4-pieces-renove-plainpalais-1619896",
+"price": 4000.0
+},
+"6ab50e537aac7bca": {
+"first_seen": "2026-11-29",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/am-properties-2726/exceptionnel-duplex-prestige-vue-jet-deau-champel-1621880",
+"price": 4000.0
+},
+"9f6e4a4de421af8c": {
+"first_seen": "2026-11-29",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/allianz-suisse-immobilier-bussigny-677/louer-champel-appartement-traversant-4-pieces-1620691",
+"price": 2089.0
+},
+"b223eeff04558846": {
+"first_seen": "2026-11-29",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/grand-saconnex/marthe-relocation-2564/louer-appartement-4-pieces-grand-saconnex-1621533",
+"price": 2048.0
+},
+"2147cab2b4c574ea": {
+"first_seen": "2026-11-29",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regie-alpes-2288/charmant-4-pieces-proche-organisations-internationales-1620856",
+"price": 2580.0
+},
+"cbc4577172adceec": {
+"first_seen": "2026-11-29",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/am-properties-2726/louer-champel-malagnou-spacieux-appartement-6-pieces-deux-balcons-1621884",
+"price": 3697.0
+},
+"e14e68d918214607": {
+"first_seen": "2026-11-29",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/bordier-schmidhauser-402/ch-dr-adolphe-pasteur-16-appartement-traversant-4-pieces-petit-saconnex-1619315",
+"price": 3626.0
+},
+"0def59eb9af1f24e": {
+"first_seen": "2026-11-29",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/chatelaine/ab-immobilier-relocation-services-2675/bel-appartement-meuble-equipe-1620724",
+"price": 4000.0
 }
 }
