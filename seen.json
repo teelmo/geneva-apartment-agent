@@ -1,119 +1,4 @@
 {
-"94b59cefc59fa16e": {
-"first_seen": "2026-08-08",
-"url": "https://flatfox.ch/en/flat/rue-jean-violette-4-1205-genf/86255276/",
-"price": 2350.0
-},
-"64db976d534f7ae2": {
-"first_seen": "2026-08-08",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-immobilier-geneve-location-ppe-siege-40/studio-5-minutes-gare-cornavin-1548221",
-"price": 3200.0
-},
-"7e1309fb119ccfea": {
-"first_seen": "2026-08-08",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/am-properties-2726/magnifique-appartement-4-pieces-90-m-geneve-eaux-vives-1547242",
-"price": 3200.0
-},
-"9edc37b580452fcf": {
-"first_seen": "2026-08-08",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/fm-management-637/plainpalais-rue-henri-christine-4-pieces-3eme-etage-env-100-1547043",
-"price": 3700.0
-},
-"0bd32ef0931bd9c4": {
-"first_seen": "2026-08-08",
-"url": "https://flatfox.ch/en/flat/ch-des-glycines-4-1206-geneve/86254208/",
-"price": 3805.0
-},
-"8ec5cc356186ce00": {
-"first_seen": "2026-08-08",
-"url": "https://flatfox.ch/en/flat/avenue-de-la-grenade-20-rue-de-lavenir-79-1207-gen/85777075/",
-"price": 2750.0
-},
-"9711f77060f9543c": {
-"first_seen": "2026-08-08",
-"url": "https://flatfox.ch/en/flat/1206-geneve/86252476/",
-"price": 3620.0
-},
-"3416941659e049ba": {
-"first_seen": "2026-08-08",
-"url": "https://flatfox.ch/en/flat/rue-de-lausanne-23-1201-geneve/86221093/",
-"price": 2340.0
-},
-"378725b6ff812c96": {
-"first_seen": "2026-08-08",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/n20-immobilier-sarl-2874/4-pieces-80m2-champel-1549716",
-"price": 3400.0
-},
-"482c7d2ea7af4cf8": {
-"first_seen": "2026-08-08",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/luxity-2238/appartement-centre-ville-1549674",
-"price": 3500.0
-},
-"e12a656d20e8539e": {
-"first_seen": "2026-08-08",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/am-properties-2726/louer-magnifique-appartement-4-pieces-rue-corbusier-geneve-1549370",
-"price": 3650.0
-},
-"76c82b790890c669": {
-"first_seen": "2026-08-08",
-"url": "https://flatfox.ch/en/flat/chemin-de-la-batie-3-1213-petit-lancy/86256255/",
-"price": 3210.0
-},
-"5713752822a1d56a": {
-"first_seen": "2026-08-08",
-"url": "https://flatfox.ch/en/flat/chemin-des-semailles-11-1212-grand-lancy/86255217/",
-"price": 2500.0
-},
-"bff19a3861349e30": {
-"first_seen": "2026-08-08",
-"url": "https://flatfox.ch/en/flat/chemin-de-la-gradelle-20-1224-chene-bougeries/86252655/",
-"price": 3510.0
-},
-"b85711ee73a5bc84": {
-"first_seen": "2026-08-08",
-"url": "https://flatfox.ch/en/flat/chemin-du-pont-10-1258-perly-certoux/86256300/",
-"price": 3200.0
-},
-"63e0ecbb1e9c6e1a": {
-"first_seen": "2026-08-08",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/vesenaz/luxity-2238/demeure-exception-pied-eau-1548925",
-"price": null
-},
-"a9cbe53f66a25b16": {
-"first_seen": "2026-08-08",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/hlp-homeloc-prestige-2282/charmant-45-pieces-plainpalais-1549517",
-"price": 1900.0
-},
-"33f6ee935e975c15": {
-"first_seen": "2026-08-08",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-immobilier-geneve-location-ppe-siege-40/appartement-4-pieces-rez-chaussee-1548134",
-"price": 2180.0
-},
-"66df7fe89e07909a": {
-"first_seen": "2026-08-08",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/rosset-immobilier-geneve-vaud-fribourg-siege-social-46/appartement-5-pieces-2eme-etage-immeuble-ascenseur-1547581",
-"price": 3180.0
-},
-"20d34f36d2f57621": {
-"first_seen": "2026-08-08",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regie-tournier-50/quartier-malagnou-4-pieces-louer-1547529",
-"price": 2470.0
-},
-"aa91a3867d0c8cd9": {
-"first_seen": "2026-08-08",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/beaver-immobilier-1964/charmant-4-pieces-1549520",
-"price": 2550.0
-},
-"d291ca000e4b0bce": {
-"first_seen": "2026-08-08",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/gerofinance-regie-rhone-location-prestige-504/residence-manoir-magnifique-4-pieces-traversant-1547518",
-"price": 3300.0
-},
-"dbada515fb9029c7": {
-"first_seen": "2026-08-08",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/vernier/regie-centre-366/appartement-5-pieces-balcon-vernier-1548295",
-"price": 2600.0
-},
 "64654d136648a9d8": {
 "first_seen": "2026-08-09",
 "url": "https://flatfox.ch/en/flat/rue-des-deux-ponts-28-1205-geneve/85894460/",
@@ -7668,5 +7553,50 @@
 "first_seen": "2026-12-05",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/moser-vernet-cie-location-gerance-352/carouge-charles-poluzzi27-110m2-1624392",
 "price": 3250.0
+},
+"878779951dbf1e59": {
+"first_seen": "2026-12-06",
+"url": "https://flatfox.ch/en/flat/1207-genf/86612239/",
+"price": 3848.0
+},
+"cf8d81f3e3acf734": {
+"first_seen": "2026-12-06",
+"url": "https://flatfox.ch/en/flat/1212-grand-lancy/86547062/",
+"price": 2350.0
+},
+"61d624d6150f8e8d": {
+"first_seen": "2026-12-06",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/soral/privalia-immobilier-586/bel-appartement-contemporain-charmant-village-soral-1624299",
+"price": 3205.0
+},
+"dff33eca113e821c": {
+"first_seen": "2026-12-06",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/grand-lancy/moser-vernet-cie-location-gerance-352/grand-lancy-chemin-palettes-3-78m2-1625083",
+"price": 2300.0
+},
+"5a41b961f1e95716": {
+"first_seen": "2026-12-06",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/grand-lancy/gerofinance-regie-rhone-geneve-44/appartement-4-pieces-78m2-environ-7eme-etage-1625403",
+"price": 2300.0
+},
+"a43b38c554a06f89": {
+"first_seen": "2026-12-06",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/comptoir-immobilier-geneve-29/bel-appartement-4-pieces-balcon-proche-toutes-commodites-1625426",
+"price": 2450.0
+},
+"81e5ddb144be851d": {
+"first_seen": "2026-12-06",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/versoix/moser-vernet-cie-locations-residentielles-592/promotion-isaac-machard-3-5-7-1625182",
+"price": 3100.0
+},
+"8334f2fd05c95897": {
+"first_seen": "2026-12-06",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/rosset-immobilier-geneve-vaud-fribourg-siege-social-46/appartement-4-pieces-6eme-dernier-etage-ascenseur-1624969",
+"price": 2500.0
+},
+"b82b3027abd6e804": {
+"first_seen": "2026-12-06",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/am-properties-2726/louer-champel-malagnou-spacieux-appartement-6-pieces-deux-balcons-1625787",
+"price": 3697.0
 }
 }
