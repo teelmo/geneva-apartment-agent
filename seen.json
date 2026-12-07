@@ -1,59 +1,4 @@
 {
-"64654d136648a9d8": {
-"first_seen": "2026-08-09",
-"url": "https://flatfox.ch/en/flat/rue-des-deux-ponts-28-1205-geneve/85894460/",
-"price": 3000.0
-},
-"606a23b8adbd23b9": {
-"first_seen": "2026-08-09",
-"url": "https://flatfox.ch/en/flat/paquis-1201-geneve/86256872/",
-"price": 2840.0
-},
-"eb10e47cadecaa1a": {
-"first_seen": "2026-08-09",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/sigwalt-immo-2699/appartement-45-pieces-aux-paquis-1549712",
-"price": 2640.0
-},
-"5a5635e1df3d62ec": {
-"first_seen": "2026-08-09",
-"url": "https://flatfox.ch/en/flat/route-de-peney-1214-vernier/86257958/",
-"price": 2300.0
-},
-"76171b32afd3b0aa": {
-"first_seen": "2026-08-09",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/les-acacias/insky-immobilier-2440/appartement-4-pieces-72m2-acacias-1547734",
-"price": 2465.0
-},
-"904edb4c7c267e3f": {
-"first_seen": "2026-08-09",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/plan-les-ouates/luxity-2238/duplex-familial-terrasse-confort-volumes-tranquillite-pla-1549672",
-"price": 3800.0
-},
-"2406cacd7edf2603": {
-"first_seen": "2026-08-09",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/athenaz-avusy/for-u-relocation-sarl-810/tres-bel-attique-moderne-5-pieces-jardin-avusy-1548223",
-"price": 3000.0
-},
-"1bc0f81596daa28c": {
-"first_seen": "2026-08-09",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/kornhaus-verwaltungs-ag-regie-immobiliere-475/quartier-eaux-vives-1549080",
-"price": 2550.0
-},
-"16ba45818f3cfe7f": {
-"first_seen": "2026-08-09",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/naef-immobilier-geneve-location-ppe-siege-40/appartement-5-pieces-grand-balcon-carouge-1549470",
-"price": 3450.0
-},
-"d285a66c75c8cda2": {
-"first_seen": "2026-08-09",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/rosset-immobilier-geneve-vaud-fribourg-siege-social-46/appartement-renove-45-pieces-4eme-etage-1549325",
-"price": 2400.0
-},
-"83cdef3d7b8d2dc5": {
-"first_seen": "2026-08-09",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/meyrin/gpf-gerance-locations-563/appartement-lumineux-4-pieces-4me-etage-traversant-meyrin-1547237",
-"price": 2200.0
-},
 "9dbd93163bb23d6a": {
 "first_seen": "2026-08-10",
 "url": "https://flatfox.ch/en/flat/rue-du-conseil-general-18-1205-genf/86259005/",
@@ -7598,5 +7543,35 @@
 "first_seen": "2026-12-06",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/am-properties-2726/louer-champel-malagnou-spacieux-appartement-6-pieces-deux-balcons-1625787",
 "price": 3697.0
+},
+"3b3875e27f019244": {
+"first_seen": "2026-12-07",
+"url": "https://flatfox.ch/en/flat/avenue-theodore-weber-34-1208-geneve/86464685/",
+"price": 3090.0
+},
+"786922a6439026f1": {
+"first_seen": "2026-12-07",
+"url": "https://flatfox.ch/en/flat/1213-petit-lancy/86612827/",
+"price": 3160.0
+},
+"de80dca938491b8d": {
+"first_seen": "2026-12-07",
+"url": "https://flatfox.ch/en/flat/1217-meyrin/86615305/",
+"price": 2535.0
+},
+"bfe685c6022a669c": {
+"first_seen": "2026-12-07",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-immobilier-geneve-location-ppe-siege-40/appartement-45-pieces-saisir-situe-proximite-parc-trembley-1623921",
+"price": 2440.0
+},
+"fe033d31376c0411": {
+"first_seen": "2026-12-07",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/versoix/davel-immobilier-sarl-727/magnifique-meuble-4pces-1623917",
+"price": 2890.0
+},
+"4e17c3a1ba405865": {
+"first_seen": "2026-12-07",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regie-centre-366/appartement-4-1-2-pieces-balcons-champel-1623675",
+"price": 3200.0
 }
 }
