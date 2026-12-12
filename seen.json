@@ -1,74 +1,4 @@
 {
-"cf20cb0e33c72555": {
-"first_seen": "2026-08-14",
-"url": "https://flatfox.ch/en/flat/rue-de-lecole-de-medecine-2-1205-geneve/86272044/",
-"price": 3020.0
-},
-"52da53025c4d2238": {
-"first_seen": "2026-08-14",
-"url": "https://flatfox.ch/en/flat/rue-du-conseil-general-18-1205-geneve/86269874/",
-"price": 2500.0
-},
-"a4624370e7b33f48": {
-"first_seen": "2026-08-14",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/insky-immobilier-2440/exclusivite-bel-appartement-4-pieces-louer-geneve-1552172",
-"price": 2140.0
-},
-"79e57c9b8b5f7eb4": {
-"first_seen": "2026-08-14",
-"url": "https://flatfox.ch/en/flat/rue-schaub-1202-genf/86270866/",
-"price": 900.0
-},
-"98af6faa3e2e4c92": {
-"first_seen": "2026-08-14",
-"url": "https://flatfox.ch/en/flat/promenade-de-leurope-9-1203-genf/86271428/",
-"price": 3545.0
-},
-"4df8dfc5d7e297bf": {
-"first_seen": "2026-08-14",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/cogerim-societe-cooperative-28/appartement-4-pieces-geneve-pres-gare-1552243",
-"price": 2033.0
-},
-"e25d0284177248e1": {
-"first_seen": "2026-08-14",
-"url": "https://flatfox.ch/en/flat/chemin-jean-baptiste-vandelle-3b-1290-versoix/86272039/",
-"price": 2930.0
-},
-"7e7e7121a194fd0b": {
-"first_seen": "2026-08-14",
-"url": "https://flatfox.ch/en/flat/chemin-jean-baptiste-vandelle-3b-1290-versoix/86272038/",
-"price": 2271.0
-},
-"37c1b06e36688d5e": {
-"first_seen": "2026-08-14",
-"url": "https://flatfox.ch/en/flat/1217-meyrin/86271928/",
-"price": 1940.0
-},
-"1f4c3f3a2a21debc": {
-"first_seen": "2026-08-14",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/spg-locations-generales-490/charmant-appartement-geneve-1552187",
-"price": 2500.0
-},
-"a6f4079fae12adf5": {
-"first_seen": "2026-08-14",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/petit-lancy/bory-cie-agence-immobiliere-21/chemin-bac-14-1213-petit-lancy-1552180",
-"price": 2400.0
-},
-"4280b42acd62f8b8": {
-"first_seen": "2026-08-14",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/versoix/gerofinance-regie-rhone-location-prestige-504/lumineux-appartement-2-chambres-vue-alpes-1551940",
-"price": 3000.0
-},
-"2dc97d4004bf7fbb": {
-"first_seen": "2026-08-14",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/wincasa-siege-602/appartement-lumineux-5-pieces-situe-rue-daubin-22-1203-geneve-1551774",
-"price": 3240.0
-},
-"3c4e5e91d53d8bf3": {
-"first_seen": "2026-08-14",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-immobilier-geneve-location-ppe-siege-40/appartement-cur-perle-lac-1552518",
-"price": 3348.0
-},
 "f22fba051732961d": {
 "first_seen": "2026-08-15",
 "url": "https://flatfox.ch/en/flat/1205-geneve/86263421/",
@@ -7658,5 +7588,60 @@
 "first_seen": "2026-12-11",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/petit-lancy/lasig-sarl-2574/magnifique-appartement-5p-petit-lancy-1630111",
 "price": 3600.0
+},
+"709fd74c9084bfe1": {
+"first_seen": "2026-12-12",
+"url": "https://flatfox.ch/en/flat/rue-guye-5-1203-genf/86629142/",
+"price": 3476.0
+},
+"250a3f433c670f90": {
+"first_seen": "2026-12-12",
+"url": "https://flatfox.ch/en/flat/rue-du-jura-30-1201-genf/86629457/",
+"price": 2650.0
+},
+"a89435e1f42700c9": {
+"first_seen": "2026-12-12",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/thonex/room-estate-1443/chambre-colocation-thonex-tram-pied-immeuble-lac-15-minutes-1627275",
+"price": 2300.0
+},
+"7f99a8503b04b1aa": {
+"first_seen": "2026-12-12",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/am-properties-2726/champel-superbe-4-pieces-85-m-traversant-vue-jura-reprise-bail-1625793",
+"price": 2300.0
+},
+"e7b5eae4ce676118": {
+"first_seen": "2026-12-12",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/luxity-2238/bel-appartement-coeur-champel-1628497",
+"price": 3300.0
+},
+"940b78a4ea129ecd": {
+"first_seen": "2026-12-12",
+"url": "https://flatfox.ch/en/flat/avenue-marc-peter-4-c-1290-chavannes-des-bois/86629139/",
+"price": 2809.0
+},
+"0690a1b9c3af241e": {
+"first_seen": "2026-12-12",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/bernex/gerofinance-regie-rhone-geneve-44/appartement-6-pieces-2eme-etage-1629281",
+"price": 2820.0
+},
+"35bed20fdcec70a0": {
+"first_seen": "2026-12-12",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/chene-bourg/for-u-relocation-sarl-810/appartement-blacon-4-pieces-thonex-1627218",
+"price": 2000.0
+},
+"4fda9ccb54078688": {
+"first_seen": "2026-12-12",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/meyrin/gerofinance-regie-rhone-geneve-44/appartement-traversant-5-pieces-environ-125m2-1629368",
+"price": 3188.0
+},
+"bed8655e3133bf23": {
+"first_seen": "2026-12-12",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/gerofinance-siege-location-2216/appartement-5-pieces-5eme-etage-1629430",
+"price": 3500.0
+},
+"dde03833ba2d818b": {
+"first_seen": "2026-12-12",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/cologny/pilet-renaud-locations-residentielles-41/appartement-4-pieces-cologny-balcon-1626711",
+"price": 3400.0
 }
 }
