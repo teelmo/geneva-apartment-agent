@@ -1,69 +1,4 @@
 {
-"f22fba051732961d": {
-"first_seen": "2026-08-15",
-"url": "https://flatfox.ch/en/flat/1205-geneve/86263421/",
-"price": 3360.0
-},
-"e8c3789f37b5f6be": {
-"first_seen": "2026-08-15",
-"url": "https://flatfox.ch/en/flat/rue-schaub-1203-genf/86273174/",
-"price": 800.0
-},
-"519c0aad141e5ef4": {
-"first_seen": "2026-08-15",
-"url": "https://flatfox.ch/en/flat/sur-demande-1202-geneve/86275873/",
-"price": 3450.0
-},
-"ca304acc00546fbd": {
-"first_seen": "2026-08-15",
-"url": "https://flatfox.ch/en/flat/chemin-moise-duboule-39-1209-geneve/86253662/",
-"price": 3245.0
-},
-"d12725ba6cd84f67": {
-"first_seen": "2026-08-15",
-"url": "https://flatfox.ch/en/flat/w-2966-rue-des-vollandes-73-1207-geneve/86273953/",
-"price": 2950.0
-},
-"3a8337914a83a8bc": {
-"first_seen": "2026-08-15",
-"url": "https://flatfox.ch/en/flat/ch-de-la-vi-longe-11-1213-onex/86272269/",
-"price": 2875.0
-},
-"692c2301b063d1ce": {
-"first_seen": "2026-08-15",
-"url": "https://flatfox.ch/en/flat/chemin-des-vignes-1c-1213-petit-lancy/86274288/",
-"price": 3400.0
-},
-"f3229a7c8415fcc3": {
-"first_seen": "2026-08-15",
-"url": "https://flatfox.ch/en/flat/chemin-du-vieux-puits-8-1228-plan-les-ouates/86272713/",
-"price": 3910.0
-},
-"3d5a1c753cf5017c": {
-"first_seen": "2026-08-15",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/imro-immobiliere-romande-381/magnifique-appartement-55-pieces-coeur-eaux-vives-1552485",
-"price": 3300.0
-},
-"e0aa67afda4f00ed": {
-"first_seen": "2026-08-15",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/apleona-schweiz-ag-670/appartement-4-pieces-quartier-tourelle-1553117",
-"price": 2875.0
-},
-"0b6f8a3ee34f3ec7": {
-"first_seen": "2026-08-15",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/versoix/zimmermann-immobilier-772/appartement599-1551684",
-"price": 3190.0
-},
-"a8959e18434c511c": {
-"first_seen": "2026-08-15",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-immobilier-geneve-location-ppe-siege-40/attique-appartement-5-pieces-5eme-etage-1551683",
-"price": 3250.0
-},
-"8c62b9bab7187da0": {
-"first_seen": "2026-08-15",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/moser-vernet-cie-locations-residentielles-592/appartement-angle-balcon-1552424",
-"price": 3600.0
-},
 "e53c891422b2e51b": {
 "first_seen": "2026-08-16",
 "url": "https://flatfox.ch/en/flat/1209-genf/86276542/",
@@ -7643,5 +7578,50 @@
 "first_seen": "2026-12-12",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/cologny/pilet-renaud-locations-residentielles-41/appartement-4-pieces-cologny-balcon-1626711",
 "price": 3400.0
+},
+"0bed562614ff130c": {
+"first_seen": "2026-12-13",
+"url": "https://flatfox.ch/en/flat/rue-crespin-16-1206-geneve/86629734/",
+"price": 3727.0
+},
+"251caf427bf571db": {
+"first_seen": "2026-12-13",
+"url": "https://flatfox.ch/en/flat/rue-benjamin-franklin-2-1201-genf/86630523/",
+"price": 2600.0
+},
+"11a1221dda47120c": {
+"first_seen": "2026-12-13",
+"url": "https://flatfox.ch/en/flat/sur-demande-1225-chene-bourg/86629912/",
+"price": 3775.0
+},
+"489bad72acb5ff31": {
+"first_seen": "2026-12-13",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/grand-lancy/grange-immobilier-34/appartement-4-pieces-balcon-grand-lancy-1628134",
+"price": 2750.0
+},
+"74dc09790f8a99c0": {
+"first_seen": "2026-12-13",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/versoix/regie-373-3155/versoix-4-pieces-meuble-86-m-5e-etage-deux-chambres-balcon-1628908",
+"price": 3060.0
+},
+"21341730475a90c8": {
+"first_seen": "2026-12-13",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/am-properties-2726/louer-jonction-bel-appartement-meuble-4-pieces-1630469",
+"price": 2950.0
+},
+"0d05612c6e19bc1f": {
+"first_seen": "2026-12-13",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/gerofinance-siege-location-2216/appartement-5-pieces-3eme-etage-1629431",
+"price": 3500.0
+},
+"f2820c5cad54b496": {
+"first_seen": "2026-12-13",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/am-properties-2726/louer-champel-malagnou-spacieux-appartement-6-pieces-deux-balcons-1630462",
+"price": 3697.0
+},
+"2d03ee1b8a6ff3b0": {
+"first_seen": "2026-12-13",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/hermance/comptoir-immobilier-geneve-29/appartement-exception-terrasse-grand-balcon-vue-1628684",
+"price": 3800.0
 }
 }
