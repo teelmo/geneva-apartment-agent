@@ -1,49 +1,4 @@
 {
-"e53c891422b2e51b": {
-"first_seen": "2026-08-16",
-"url": "https://flatfox.ch/en/flat/1209-genf/86276542/",
-"price": 2490.0
-},
-"0e620bca90fb91f9": {
-"first_seen": "2026-08-16",
-"url": "https://flatfox.ch/en/flat/moillebeau-1209-genf/86276846/",
-"price": 1300.0
-},
-"06a9660435e4b4e0": {
-"first_seen": "2026-08-16",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/luxity-2238/appartement-4-pieces-deux-pas-gare-cornavin-1552000",
-"price": 2700.0
-},
-"6b4eb13bcf2f78e7": {
-"first_seen": "2026-08-16",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/meyrin/rosset-immobilier-geneve-vaud-fribourg-siege-social-46/appartement-5-pieces-5eme-etage-1553040",
-"price": 2500.0
-},
-"98cee00534e7f741": {
-"first_seen": "2026-08-16",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-immobilier-geneve-location-ppe-siege-40/louer-appartement-4-pieces-4eme-etage-1551786",
-"price": 2680.0
-},
-"944530fbcbde953e": {
-"first_seen": "2026-08-16",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/chene-bourg/livit-ag-real-estate-management-675/joli-appartement-chene-bourg-1551721",
-"price": 2380.0
-},
-"f7b908b07368caac": {
-"first_seen": "2026-08-16",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/privera-lausanne-972/saisir-magnifique-duplex-coeur-geneve-1551842",
-"price": 3500.0
-},
-"ab3d2c97def011ff": {
-"first_seen": "2026-08-16",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/thonex/gerofinance-siege-location-2216/4-pieces-attique-terrasse-toiture-1551580",
-"price": 3200.0
-},
-"7932a18e31f75068": {
-"first_seen": "2026-08-16",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/bordier-schmidhauser-402/rue-bovy-lysberg-9-hesse-12-appartement-5-pieces-1551442",
-"price": 4000.0
-},
 "975028d47c3f5bad": {
 "first_seen": "2026-08-17",
 "url": "https://flatfox.ch/en/flat/rue-des-freres-lumiere-1227-les-acacias/86278122/",
@@ -7623,5 +7578,55 @@
 "first_seen": "2026-12-13",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/hermance/comptoir-immobilier-geneve-29/appartement-exception-terrasse-grand-balcon-vue-1628684",
 "price": 3800.0
+},
+"0323ff7de90f787a": {
+"first_seen": "2026-12-14",
+"url": "https://flatfox.ch/en/flat/chemin-de-la-boisserette-1208-geneva/86634478/",
+"price": 2980.0
+},
+"98493a8b6b6a06e5": {
+"first_seen": "2026-12-14",
+"url": "https://flatfox.ch/en/flat/1207-geneve/86633581/",
+"price": 3460.0
+},
+"35ab4e36b143ebd9": {
+"first_seen": "2026-12-14",
+"url": "https://flatfox.ch/en/flat/rue-des-marbriers-4-1204-genf/86630786/",
+"price": 2800.0
+},
+"1e7c1794556a327c": {
+"first_seen": "2026-12-14",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/nsr-group-1607/magnifique-appartement-haussmannien-renove-4-pieces-boulevard-helvetique-1631362",
+"price": 3200.0
+},
+"577c98eff1fe826d": {
+"first_seen": "2026-12-14",
+"url": "https://flatfox.ch/en/flat/vieux-chemin-dornex-1213-petit-lancy/86632353/",
+"price": 3120.0
+},
+"d0868f848ca8261c": {
+"first_seen": "2026-12-14",
+"url": "https://flatfox.ch/en/flat/1245-collonge-bellerive/86634103/",
+"price": 3400.0
+},
+"3161ed92b6c8d9e4": {
+"first_seen": "2026-12-14",
+"url": "https://flatfox.ch/en/flat/1227-les-acacias/86634228/",
+"price": 2200.0
+},
+"6ce60902f6a7df64": {
+"first_seen": "2026-12-14",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/rosset-immobilier-geneve-vaud-fribourg-siege-social-46/appartement-4-pieces-4eme-etage-immeuble-ascenseur-terme-fixe-3-ans-1630022",
+"price": 1920.0
+},
+"c176010d3ace1690": {
+"first_seen": "2026-12-14",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/rosset-immobilier-geneve-vaud-fribourg-siege-social-46/appartement-5-pieces-6eme-etage-situe-immeuble-quartier-florissant-1630329",
+"price": 3500.0
+},
+"bc581f678c81b7d1": {
+"first_seen": "2026-12-14",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/onex/grange-immobilier-34/appartement-4-pieces-duplex-jardin-1628102",
+"price": 2900.0
 }
 }
