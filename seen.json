@@ -1,49 +1,4 @@
 {
-"518d2c77914461d9": {
-"first_seen": "2026-08-19",
-"url": "https://flatfox.ch/en/flat/rue-jean-senebier-1205-geneva/86284495/",
-"price": 3250.0
-},
-"af24979e501e88c6": {
-"first_seen": "2026-08-19",
-"url": "https://flatfox.ch/en/flat/gare-des-eaux-vive-1207-genf/86284098/",
-"price": 2300.0
-},
-"1888a573d1b82787": {
-"first_seen": "2026-08-19",
-"url": "https://flatfox.ch/en/flat/rue-butini-1202-geneve/86282631/",
-"price": 3600.0
-},
-"93350d11379be455": {
-"first_seen": "2026-08-19",
-"url": "https://flatfox.ch/en/flat/1202-geneve/86281179/",
-"price": 2860.0
-},
-"5e41c3a2523eb800": {
-"first_seen": "2026-08-19",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/chene-bourg/rdb-immobilier-2822/appartement-4-pieces-3eme-etage-sans-ascenseur-situe-chene-bourg-1225-1555486",
-"price": 2200.0
-},
-"27a2d155395d8426": {
-"first_seen": "2026-08-19",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/grand-lancy/cogerim-societe-cooperative-28/bel-appartement-4-pieces-grand-lancy-1555271",
-"price": 1850.0
-},
-"e42e9f45765f3d24": {
-"first_seen": "2026-08-19",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/grand-lancy/cogerim-societe-cooperative-28/bel-appartement-5-pieces-grand-lancy-renove-1555272",
-"price": 2500.0
-},
-"44eb5d0c852691d9": {
-"first_seen": "2026-08-19",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/petit-lancy/rdb-immobilier-2822/appartement-4-pieces-3eme-etage-situe-petit-lancy-1213-parking-1552030",
-"price": 3000.0
-},
-"96f0397f9c85ba8b": {
-"first_seen": "2026-08-19",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/rosset-immobilier-geneve-vaud-fribourg-siege-social-46/beau-5-pieces-3eme-etage-balcon-1554635",
-"price": 2900.0
-},
 "38efa0d5b21b3ae2": {
 "first_seen": "2026-08-20",
 "url": "https://flatfox.ch/en/flat/rue-des-sources-22-1205-genf/86288469/",
@@ -7648,5 +7603,40 @@
 "first_seen": "2026-12-16",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regie-373-3155/florissant-4-pieces-renove-80-m-deux-chambres-dressing-balcon-arbore-1628958",
 "price": 3800.0
+},
+"eb47264a71f5f699": {
+"first_seen": "2026-12-17",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/grange-immobilier-34/bel-appartement-4-pieces-rafraichi-2eme-etage-quartier-plainpalais-1632228",
+"price": 2900.0
+},
+"f30204a050de00d5": {
+"first_seen": "2026-12-17",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/luxity-2238/bel-appartement-balcon-champel-1630510",
+"price": 3210.0
+},
+"fd19bf4c8f871ff2": {
+"first_seen": "2026-12-17",
+"url": "https://flatfox.ch/en/flat/1227-les-acacias/86641621/",
+"price": 2500.0
+},
+"a9efbf2ff2b5dea0": {
+"first_seen": "2026-12-17",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/satigny/regie-tournier-50/coeur-campagne-genevoise-appartement-5-pieces-rez-chaussee-grand-jardin-1631793",
+"price": 3200.0
+},
+"bdc3b9b5ab16aa5f": {
+"first_seen": "2026-12-17",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/home-sweet-home-1569/rue-liotard-2-pces-02-1629986",
+"price": 3200.0
+},
+"856661e05a22ea80": {
+"first_seen": "2026-12-17",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/versoix/gerofinance-regie-rhone-location-prestige-504/4-chambres-balcon-proche-college-leman-1632427",
+"price": 3500.0
+},
+"18f4832ff4b82099": {
+"first_seen": "2026-12-17",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/gerofinance-siege-location-2216/charmant-appartement-attique-coeur-eaux-vives-1629441",
+"price": 3500.0
 }
 }
