@@ -1,69 +1,4 @@
 {
-"38efa0d5b21b3ae2": {
-"first_seen": "2026-08-20",
-"url": "https://flatfox.ch/en/flat/rue-des-sources-22-1205-genf/86288469/",
-"price": 3080.0
-},
-"8d0d8236e9850956": {
-"first_seen": "2026-08-20",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/grange-immobilier-34/appartement-5-pieces-traversant-plainpalais-1556593",
-"price": 2950.0
-},
-"dc528d0ea8177df3": {
-"first_seen": "2026-08-20",
-"url": "https://flatfox.ch/en/flat/1205-genf/86288472/",
-"price": 2950.0
-},
-"cca81515db76e32a": {
-"first_seen": "2026-08-20",
-"url": "https://flatfox.ch/en/flat/champ-baron-1209-geneva/86284518/",
-"price": 2600.0
-},
-"ff9cbaa813e7db8a": {
-"first_seen": "2026-08-20",
-"url": "https://flatfox.ch/en/flat/rue-du-clos-1207-genf/86286534/",
-"price": 3270.0
-},
-"6a396949e23d059e": {
-"first_seen": "2026-08-20",
-"url": "https://flatfox.ch/en/flat/1279-bogis-bossey/86286514/",
-"price": 2950.0
-},
-"74f1b223f7187168": {
-"first_seen": "2026-08-20",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/orlando-immobilier-2151/bel-appartement-neuf-5-pieces-2-etage-balcon-1555559",
-"price": 3900.0
-},
-"2e09a48603f5f9e4": {
-"first_seen": "2026-08-20",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/grand-lancy/rosset-immobilier-geneve-vaud-fribourg-siege-social-46/appartement-5-pieces-3eme-etage-environ-88m2-1552763",
-"price": 2250.0
-},
-"b9272ef8d69c2b5d": {
-"first_seen": "2026-08-20",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/brun-edouard-cie-cofimob-23/appartement-4-pieces-balcon-entierement-renove-situe-5eme-etage-1554724",
-"price": 2050.0
-},
-"9ba78734b0e7a471": {
-"first_seen": "2026-08-20",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/cointrin/betterhomes-schweiz-ag-611/vivre-calme-jardin-1-400-m-1556909",
-"price": 3980.0
-},
-"14ce2ef171b750e3": {
-"first_seen": "2026-08-20",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/chene-bourg/gerofinance-siege-location-2216/nouvel-immeuble-situe-commune-chene-bourg-proximite-1556664",
-"price": 2900.0
-},
-"2b95790739476bfd": {
-"first_seen": "2026-08-20",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/chene-bougeries/les-regisseurs-associes-36/charmant-appartement-subventionne-6-pieces-balcon-cadre-privilegie-chene-bougeries-1556271",
-"price": 2511.0
-},
-"b549e44105dded6f": {
-"first_seen": "2026-08-20",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/grand-saconnex/n20-immobilier-sarl-2874/superbe-4-pieces-box-cave-1556375",
-"price": 3500.0
-},
 "c695407df69e0fc1": {
 "first_seen": "2026-08-21",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/atelia-sarl-1946/appartement-35-pieces-balcon-1557564",
@@ -7638,5 +7573,75 @@
 "first_seen": "2026-12-17",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/gerofinance-siege-location-2216/charmant-appartement-attique-coeur-eaux-vives-1629441",
 "price": 3500.0
+},
+"abf0a8854c35084f": {
+"first_seen": "2026-12-18",
+"url": "https://flatfox.ch/en/flat/rue-des-pecheries-10-1205-geneve/86489512/",
+"price": 2990.0
+},
+"a80790f1266f86d8": {
+"first_seen": "2026-12-18",
+"url": "https://flatfox.ch/en/flat/rue-louis-curval-14-1206-geneve/86643093/",
+"price": 2861.0
+},
+"5fca743816d0735b": {
+"first_seen": "2026-12-18",
+"url": "https://flatfox.ch/en/flat/1209-geneve/86643381/",
+"price": 3900.0
+},
+"ba5f9e0d11b2be32": {
+"first_seen": "2026-12-18",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/swixim-nyon-2784/location-courte-duree-4-pieces-crets-champel-1633091",
+"price": 3000.0
+},
+"4e48e8ec3cda83cc": {
+"first_seen": "2026-12-18",
+"url": "https://flatfox.ch/en/flat/1291-commugny/86643569/",
+"price": 2200.0
+},
+"e93491380c53e825": {
+"first_seen": "2026-12-18",
+"url": "https://flatfox.ch/en/flat/avenue-de-mategnin-63-1217-meyrin/86643059/",
+"price": 2395.0
+},
+"f16a8355771358c6": {
+"first_seen": "2026-12-18",
+"url": "https://flatfox.ch/en/flat/rue-des-mouettes-7-1227-les-acacias/86642859/",
+"price": 2910.0
+},
+"b6734d7c7e52a2be": {
+"first_seen": "2026-12-18",
+"url": "https://flatfox.ch/en/flat/1290-chavannes-des-bois/86642816/",
+"price": 2800.0
+},
+"895ab5dec16ed716": {
+"first_seen": "2026-12-18",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/chatelaine/naef-immobilier-geneve-location-ppe-siege-40/appartement-4-pieces-chatelaine-1633338",
+"price": 2255.0
+},
+"bc71f2379810fc62": {
+"first_seen": "2026-12-18",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/vernier/naef-immobilier-geneve-location-ppe-siege-40/bel-appartement-cheminee-1632279",
+"price": 2600.0
+},
+"6189dcf48c7a1513": {
+"first_seen": "2026-12-18",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/wincasa-siege-602/appartement-4-pieces-champel-1633038",
+"price": 2432.0
+},
+"afd6d46023eb6b19": {
+"first_seen": "2026-12-18",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/les-acacias/kornhaus-verwaltungs-ag-regie-immobiliere-475/bel-appartement-traversant-double-terrasses-aux-acacias-1633066",
+"price": 2650.0
+},
+"e459b11f0a54cde8": {
+"first_seen": "2026-12-18",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/wincasa-siege-602/5-pieces-lumineux-10eme-etage-terrasses-vue-degagee-1631817",
+"price": 3490.0
+},
+"da5eeffa6278003c": {
+"first_seen": "2026-12-18",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/cologny/daudin-cie-31/bel-appartement-traversant-deux-jardins-cologny-1632597",
+"price": 3600.0
 }
 }
