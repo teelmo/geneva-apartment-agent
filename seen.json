@@ -1,99 +1,4 @@
 {
-"c695407df69e0fc1": {
-"first_seen": "2026-08-21",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/atelia-sarl-1946/appartement-35-pieces-balcon-1557564",
-"price": 2500.0
-},
-"9e829f2913606982": {
-"first_seen": "2026-08-21",
-"url": "https://flatfox.ch/en/flat/ch-des-glycines-2-1206-geneve/86151961/",
-"price": 3940.0
-},
-"aa9a4379c1bbda02": {
-"first_seen": "2026-08-21",
-"url": "https://flatfox.ch/en/flat/rue-de-la-servette-46-1202-geneve/85955247/",
-"price": 2540.0
-},
-"50e12ca5500c2538": {
-"first_seen": "2026-08-21",
-"url": "https://flatfox.ch/en/flat/1206-genf/86291338/",
-"price": 3320.0
-},
-"4daf86fc82083c42": {
-"first_seen": "2026-08-21",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/betterhomes-schweiz-ag-611/charmant-meuble-central-couple-ou-famille-1553310",
-"price": 3200.0
-},
-"62b5039f9d493c73": {
-"first_seen": "2026-08-21",
-"url": "https://flatfox.ch/en/flat/av-louis-casai-45a-1216-cointrin/86291364/",
-"price": 3078.0
-},
-"21fa9b632169200d": {
-"first_seen": "2026-08-21",
-"url": "https://flatfox.ch/en/flat/1233-bernex/86291561/",
-"price": 3500.0
-},
-"05452d5e11c36de1": {
-"first_seen": "2026-08-21",
-"url": "https://flatfox.ch/en/flat/promenade-des-artisans-26-1217-meyrin/86291644/",
-"price": 3271.0
-},
-"a4301cb09ba86f85": {
-"first_seen": "2026-08-21",
-"url": "https://flatfox.ch/en/flat/1212-grand-lancy/86291633/",
-"price": 2833.0
-},
-"75da989e76283d39": {
-"first_seen": "2026-08-21",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/bernex/millenium-properties-845/appartement-familial-balcons-cur-bernex-1557442",
-"price": 3500.0
-},
-"83cfc4e76feb3886": {
-"first_seen": "2026-08-21",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/plan-les-ouates/luxity-2238/duplex-familial-terrasse-confort-volumes-tranquillite-pla-1557219",
-"price": 3520.0
-},
-"ceb3349b3fca9edc": {
-"first_seen": "2026-08-21",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/versoix/moser-vernet-cie-location-gerance-352/versoix-chemin-jean-baptiste-vandelle-13-85-1554481",
-"price": 2450.0
-},
-"cc5e1a2d4590c748": {
-"first_seen": "2026-08-21",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/livit-ag-real-estate-management-675/bel-appartement-plainpalais-1556608",
-"price": 2650.0
-},
-"b3390dae00d7c545": {
-"first_seen": "2026-08-21",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/cointrin/wincasa-siege-602/appartement-5-pieces-situe-proche-aeroport-1557367",
-"price": 2678.0
-},
-"a3eb64444f5ca28b": {
-"first_seen": "2026-08-21",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/rosset-immobilier-geneve-vaud-fribourg-siege-social-46/appartement-55-pieces-7eme-etage-1554620",
-"price": 3100.0
-},
-"a03b5573563a278f": {
-"first_seen": "2026-08-21",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/onex/allianz-suisse-immobilier-bussigny-677/appartement-entierement-renove-4-pieces-no-01-rez-chaussee-1553227",
-"price": 2700.0
-},
-"b2c9fb0e53cb304a": {
-"first_seen": "2026-08-21",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regimo-lausanne-865/louer-sans-caution-ideal-les-familles-quartier-verdoyant-1557555",
-"price": 3715.0
-},
-"ee46417e95701247": {
-"first_seen": "2026-08-21",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/thonex/laura-muntmark-real-estate-2877/appartement-2-pieces-louer-thonex-1556669",
-"price": 3715.0
-},
-"2a6e555084c70f4e": {
-"first_seen": "2026-08-21",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/thonex/room-estate-1443/geraumiges-coliving-mit-stadtanschluss-und-naturnahe-in-thonex-1552828",
-"price": 3715.0
-},
 "dd84a95103ff9023": {
 "first_seen": "2026-08-22",
 "url": "https://flatfox.ch/en/flat/1206-geneve/86281364/",
@@ -7643,5 +7548,80 @@
 "first_seen": "2026-12-18",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/cologny/daudin-cie-31/bel-appartement-traversant-deux-jardins-cologny-1632597",
 "price": 3600.0
+},
+"67859bbc204c7b99": {
+"first_seen": "2026-12-19",
+"url": "https://flatfox.ch/en/flat/ch-du-champ-baron-10-12-8-1209-geneve/86646061/",
+"price": 3270.0
+},
+"e7bb147c09f264f6": {
+"first_seen": "2026-12-19",
+"url": "https://flatfox.ch/en/flat/rue-marie-brechbuhl-3-5-1202-geneve/86645086/",
+"price": 3200.0
+},
+"d0003d7090bc1c64": {
+"first_seen": "2026-12-19",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/millenium-properties-845/bel-appartement-traversant-4-pieces-piscine-petit-saconnex-1633099",
+"price": 3900.0
+},
+"9bd42de2aa1a415e": {
+"first_seen": "2026-12-19",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/getthekey-3172/appartement-4-pieces-eaux-vives-geneve-1633703",
+"price": 3200.0
+},
+"d271e23cccc9ff22": {
+"first_seen": "2026-12-19",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/thonex/am-properties-2726/louer-magnifique-appartement-5-pieces-thonex-115-m-1630471",
+"price": 4000.0
+},
+"a3864a8fdd0d438f": {
+"first_seen": "2026-12-19",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/getthekey-3172/appartement-meuble-standing-4-pieces-paquis-geneve-1633731",
+"price": 4000.0
+},
+"f531ed393c40a009": {
+"first_seen": "2026-12-19",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/getthekey-3172/appartement-meuble-standing-4-pieces-eaux-vives-geneve-1633737",
+"price": 3900.0
+},
+"4f0f24176423d5ba": {
+"first_seen": "2026-12-19",
+"url": "https://flatfox.ch/en/flat/grande-tour-lignon-1219-aire/86646814/",
+"price": 2500.0
+},
+"086c18b7107d88be": {
+"first_seen": "2026-12-19",
+"url": "https://flatfox.ch/en/flat/avenue-de-crozet-38-a-48-1219-chatelaine/86646260/",
+"price": 2950.0
+},
+"86f196b8c64cf47f": {
+"first_seen": "2026-12-19",
+"url": "https://flatfox.ch/en/flat/1213-petit-lancy/86645786/",
+"price": 3120.0
+},
+"92d50a4cb1011e87": {
+"first_seen": "2026-12-19",
+"url": "https://flatfox.ch/en/flat/chemin-de-sales-11-15-libre-1214-vernier/86646258/",
+"price": 2600.0
+},
+"37657b0f365974a4": {
+"first_seen": "2026-12-19",
+"url": "https://flatfox.ch/en/flat/1218-grand-saconnex/86646466/",
+"price": 3715.0
+},
+"788253ece7f57f81": {
+"first_seen": "2026-12-19",
+"url": "https://flatfox.ch/en/flat/1217-meyrin/86646406/",
+"price": 3100.0
+},
+"6ee84d1fd864776f": {
+"first_seen": "2026-12-19",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/les-acacias/getthekey-3172/appartement-4-pieces-les-acacias-1633700",
+"price": 2800.0
+},
+"487371921b8a7325": {
+"first_seen": "2026-12-19",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/meyrin/gerofinance-regie-rhone-2736/appartement-4-pieces-5eme-etage-1633043",
+"price": 2145.0
 }
 }
