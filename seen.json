@@ -1,49 +1,4 @@
 {
-"288c2eca291514bb": {
-"first_seen": "2026-08-23",
-"url": "https://flatfox.ch/en/flat/rue-du-grand-pre-76-1202-geneve/86041434/",
-"price": 2990.0
-},
-"457a2f40e3e40396": {
-"first_seen": "2026-08-23",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/grange-immobilier-34/appartement-5-pieces-renove-grand-saconnex-1555562",
-"price": 2800.0
-},
-"48846dfca1cc5b97": {
-"first_seen": "2026-08-23",
-"url": "https://flatfox.ch/en/flat/gare-cornavin-1201-genf/86296401/",
-"price": 2450.0
-},
-"91bfc15548a4854a": {
-"first_seen": "2026-08-23",
-"url": "https://flatfox.ch/en/flat/1203-genf/86296602/",
-"price": 2350.0
-},
-"db9991f385ac9efe": {
-"first_seen": "2026-08-23",
-"url": "https://flatfox.ch/en/flat/1213-petit-lancy/86296189/",
-"price": 3200.0
-},
-"efa1e5e30f9a183f": {
-"first_seen": "2026-08-23",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/chene-bougeries/livit-ag-real-estate-management-675/vivre-jolie-commune-chene-bougeries-1556359",
-"price": 2580.0
-},
-"4a1bb639d846d28a": {
-"first_seen": "2026-08-23",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/luxity-2238/appartement-meuble-deux-pas-vieux-carouge-1557108",
-"price": 4000.0
-},
-"965fbfc96892820c": {
-"first_seen": "2026-08-23",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/bargueton-immobilier-2637/furnished-45-room-apartment-with-terrace-balcony-and-outdoor-parking-geneva-appartement-1557053",
-"price": 4000.0
-},
-"3036939cf89fa35b": {
-"first_seen": "2026-08-23",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/apleona-schweiz-ag-670/appartement-attique-quartier-eaux-vives-1558767",
-"price": 4000.0
-},
 "b99ac6a0873c4c1c": {
 "first_seen": "2026-08-24",
 "url": "https://flatfox.ch/en/flat/rte-de-chene-80a-1224-chene-bougeries/86297360/",
@@ -7608,5 +7563,55 @@
 "first_seen": "2026-12-20",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/moser-vernet-cie-locations-residentielles-592/appartement-deux-pas-lac-1633526",
 "price": 4000.0
+},
+"f7447b8e2f260655": {
+"first_seen": "2026-12-21",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/vernier/room-estate-1443/coliving-connecte-convivial-vernier-1633534",
+"price": 2500.0
+},
+"c94862a337f2b9b4": {
+"first_seen": "2026-12-21",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/thonex/spg-locations-generales-490/appartement-coquet-thonex-1633653",
+"price": 2500.0
+},
+"e97949ca6c3b34bb": {
+"first_seen": "2026-12-21",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/getthekey-3172/appartement-standing-4-pieces-florissant-geneve-1633734",
+"price": 3800.0
+},
+"6fd3cc1273bcdf6d": {
+"first_seen": "2026-12-21",
+"url": "https://flatfox.ch/en/flat/1219-aire/86647804/",
+"price": 3350.0
+},
+"0cfbd0adff24e104": {
+"first_seen": "2026-12-21",
+"url": "https://flatfox.ch/en/flat/chemin-de-drize-1256-troinex/86648199/",
+"price": 3900.0
+},
+"03412895bafe3388": {
+"first_seen": "2026-12-21",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/les-acacias/getthekey-3172/appartement-4-pieces-les-acacias-1633693",
+"price": 2800.0
+},
+"5956baf8fab355d0": {
+"first_seen": "2026-12-21",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/meyrin/rosset-immobilier-geneve-vaud-fribourg-siege-social-46/appartement-55-pieces-8eme-etage-situe-immeuble-meyrin-1633546",
+"price": 2500.0
+},
+"163ed44a02c51d67": {
+"first_seen": "2026-12-21",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/wincasa-siege-602/appartement-lumineux-proche-toutes-les-organisations-internaionales-1633572",
+"price": 2850.0
+},
+"54f2521d8b2e82a3": {
+"first_seen": "2026-12-21",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/vesenaz/moser-vernet-cie-location-gerance-352/vesenaz-thonon-66-78-1633648",
+"price": 2250.0
+},
+"07cc1c3d9715f44e": {
+"first_seen": "2026-12-21",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/spg-locations-generales-490/bel-appartement-geneve-1633463",
+"price": 3200.0
 }
 }
