@@ -1,24 +1,4 @@
 {
-"b99ac6a0873c4c1c": {
-"first_seen": "2026-08-24",
-"url": "https://flatfox.ch/en/flat/rte-de-chene-80a-1224-chene-bougeries/86297360/",
-"price": 3318.0
-},
-"e0aaebc845651bd6": {
-"first_seen": "2026-08-24",
-"url": "https://flatfox.ch/en/flat/rue-des-lattes-1217-meyrin/86297354/",
-"price": 2320.0
-},
-"4bb02c492fc6c3e2": {
-"first_seen": "2026-08-24",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/versoix/naef-immobilier-geneve-location-ppe-siege-40/appartement-1554289",
-"price": 2400.0
-},
-"5eab3eb749ac5755": {
-"first_seen": "2026-08-24",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/russin/jade-mounier-immobilier-3104/appartement-terrasse-5-pieces-1555131",
-"price": 3480.0
-},
 "8a6261b1e94db6e4": {
 "first_seen": "2026-08-25",
 "url": "https://flatfox.ch/en/flat/rue-du-jura-17-1201-geneve/86301031/",
@@ -7613,5 +7593,40 @@
 "first_seen": "2026-12-21",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/spg-locations-generales-490/bel-appartement-geneve-1633463",
 "price": 3200.0
+},
+"8a33308a7d39626a": {
+"first_seen": "2026-12-22",
+"url": "https://flatfox.ch/en/flat/rue-de-carouge-61-1205-geneve/86650213/",
+"price": 2980.0
+},
+"a981c21a9aac38f1": {
+"first_seen": "2026-12-22",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/luxity-2238/art-vivre-face-jet-eau-1632105",
+"price": 2432.0
+},
+"7701e4ca7d749979": {
+"first_seen": "2026-12-22",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/luxity-2238/superbe-appartement-coeur-genveve-1634006",
+"price": 2950.0
+},
+"e710b4d6c1d1810d": {
+"first_seen": "2026-12-22",
+"url": "https://flatfox.ch/en/flat/rue-des-caroubiers-1227-les-acacias/86650844/",
+"price": 3950.0
+},
+"34a28fe9e053a516": {
+"first_seen": "2026-12-22",
+"url": "https://flatfox.ch/en/flat/chemin-du-soujet-15-1234-vessy/86651646/",
+"price": 3675.0
+},
+"31a9ecefb579e25f": {
+"first_seen": "2026-12-22",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/chatelaine/naef-immobilier-geneve-location-ppe-siege-40/appartement-4-pieces-chatelaine-1633389",
+"price": 2320.0
+},
+"cc60ff8614edfc35": {
+"first_seen": "2026-12-22",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/versoix/charles-besuchet-19/appartement-55-pieces-versoix-1634225",
+"price": 3400.0
 }
 }
