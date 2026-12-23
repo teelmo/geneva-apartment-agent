@@ -1,44 +1,4 @@
 {
-"8a6261b1e94db6e4": {
-"first_seen": "2026-08-25",
-"url": "https://flatfox.ch/en/flat/rue-du-jura-17-1201-geneve/86301031/",
-"price": 2600.0
-},
-"97075a0c0177c6e4": {
-"first_seen": "2026-08-25",
-"url": "https://flatfox.ch/en/flat/rue-tronchin-1202-genf/86299315/",
-"price": 2860.0
-},
-"b97cbaddec6cdfa0": {
-"first_seen": "2026-08-25",
-"url": "https://flatfox.ch/en/flat/1202-genf/86303421/",
-"price": null
-},
-"26b13933109d4ef7": {
-"first_seen": "2026-08-25",
-"url": "https://flatfox.ch/en/flat/route-des-molards-1281-russin/86299197/",
-"price": 3480.0
-},
-"d47975111b387d1e": {
-"first_seen": "2026-08-25",
-"url": "https://flatfox.ch/en/flat/1281-russin/86299516/",
-"price": 3480.0
-},
-"ee19a6c61c15d397": {
-"first_seen": "2026-08-25",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/versoix/grange-immobilier-34/appartement-55-piece-spacieux-versoix-1559635",
-"price": 2600.0
-},
-"03fe1a210e8f4962": {
-"first_seen": "2026-08-25",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/lignon/comptoir-immobilier-geneve-29/appartement-entierement-renove-situe-environnement-verdoyant-pro-1559428",
-"price": 1550.0
-},
-"411606d0357a90c2": {
-"first_seen": "2026-08-25",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/hlp-homeloc-prestige-2282/charmant-45-pieces-proche-parc-geisendorf-1558921",
-"price": 3350.0
-},
 "b6d208360799ee81": {
 "first_seen": "2026-08-26",
 "url": "https://flatfox.ch/en/flat/av-du-bouchet-8-1209-geneve/86290447/",
@@ -7628,5 +7588,65 @@
 "first_seen": "2026-12-22",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/versoix/charles-besuchet-19/appartement-55-pieces-versoix-1634225",
 "price": 3400.0
+},
+"a449277f3840fa4d": {
+"first_seen": "2026-12-23",
+"url": "https://flatfox.ch/en/flat/av-du-bouchet-10-1209-geneve/86653328/",
+"price": 2825.0
+},
+"d639cc27d1f4847f": {
+"first_seen": "2026-12-23",
+"url": "https://flatfox.ch/en/flat/avenue-giuseppe-motta-1202-geneve/86653092/",
+"price": 2990.0
+},
+"ed1f0f4a1e0df76f": {
+"first_seen": "2026-12-23",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/luxity-2238/tres-bel-appartement-proximite-parc-bertrand-champel-1634008",
+"price": 4000.0
+},
+"0463e1c451cf47b0": {
+"first_seen": "2026-12-23",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/ab-immobilier-relocation-services-2675/superbe-attique-terrasse-magnifique-vue-lac-1631977",
+"price": null
+},
+"f40c9df56450233c": {
+"first_seen": "2026-12-23",
+"url": "https://flatfox.ch/en/flat/rue-des-noirettes-9-1227-carouge-ge/85899192/",
+"price": 3480.0
+},
+"02b5c8ccb6aec546": {
+"first_seen": "2026-12-23",
+"url": "https://flatfox.ch/en/flat/avenue-de-crozet-38-a-48-1219-chatelaine/86652257/",
+"price": 2600.0
+},
+"3d989c310baa7ffc": {
+"first_seen": "2026-12-23",
+"url": "https://flatfox.ch/en/flat/chemin-du-jardin-alpin-3-1217-meyrin/86653367/",
+"price": 3460.0
+},
+"f934c84e5f4e7c34": {
+"first_seen": "2026-12-23",
+"url": "https://flatfox.ch/en/flat/route-dannecy-4-1228-plan-les-ouates/86653429/",
+"price": 3700.0
+},
+"4a5b1ef6a62f2f4a": {
+"first_seen": "2026-12-23",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/vernier/spg-locations-generales-490/charmant-appartement-vernier-1633655",
+"price": 2600.0
+},
+"022ca857fe7241ef": {
+"first_seen": "2026-12-23",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/naef-immobilier-geneve-location-ppe-siege-40/appartement-cours-renovation-5-pieces-7eme-etage-env-79m2-1634269",
+"price": 2800.0
+},
+"34c7e5d867306097": {
+"first_seen": "2026-12-23",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/grange-immobilier-34/appartement-4-pieces-traversant-entierement-renove-secteur-gare-1634590",
+"price": 2500.0
+},
+"d1b6aedbfb6fc81c": {
+"first_seen": "2026-12-23",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/chatelaine/spg-locations-generales-490/appartement-chatelaine-1634735",
+"price": 2600.0
 }
 }
