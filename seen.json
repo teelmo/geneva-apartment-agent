@@ -1,19 +1,4 @@
 {
-"f614e4b77bfb9b1d": {
-"first_seen": "2026-08-29",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/gerofinance-siege-location-2216/appartement-5-pieces-2eme-etage-1563355",
-"price": 2650.0
-},
-"bcaf73e069652614": {
-"first_seen": "2026-08-29",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/les-acacias/bordier-schmidhauser-402/rue-grand-bureau-19-bel-appartement-5-pieces-1563371",
-"price": 2800.0
-},
-"f932313de0e7f140": {
-"first_seen": "2026-08-29",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/hlp-homeloc-prestige-2282/charmant-4-pieces-proche-arve-1562541",
-"price": 2500.0
-},
 "1864d536a2714187": {
 "first_seen": "2026-08-30",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/bernex/gerofinance-regie-rhone-geneve-44/appartement-traversant-4-pieces-3eme-etage-1562280",
@@ -7503,5 +7488,10 @@
 "first_seen": "2026-12-26",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/cologny/naef-immobilier-geneve-location-ppe-siege-40/bel-appartement-angle-tres-lumineux-residence-piscine-1634738",
 "price": 3900.0
+},
+"7cfdf9de45a16c0c": {
+"first_seen": "2026-12-27",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/vessy/rosset-immobilier-geneve-vaud-fribourg-siege-social-46/appartement-4-pieces-1er-etage-ascenseur-1634623",
+"price": 3600.0
 }
 }
