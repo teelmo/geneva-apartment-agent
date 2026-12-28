@@ -1,19 +1,4 @@
 {
-"1864d536a2714187": {
-"first_seen": "2026-08-30",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/bernex/gerofinance-regie-rhone-geneve-44/appartement-traversant-4-pieces-3eme-etage-1562280",
-"price": 2150.0
-},
-"f6e1d10f13f88c72": {
-"first_seen": "2026-08-30",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/rosset-immobilier-geneve-vaud-fribourg-siege-social-46/louer-appartement-subventionne-regime-hm-1562195",
-"price": 2398.0
-},
-"0e552d7efd901286": {
-"first_seen": "2026-08-30",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/grand-saconnex/am-properties-2726/appartement-lumineux-45-pieces-balcon-8-etage-1563934",
-"price": 3050.0
-},
 "4049fae8d4ebc362": {
 "first_seen": "2026-08-31",
 "url": "https://flatfox.ch/en/flat/1209-geneve/86321885/",
@@ -7493,5 +7478,15 @@
 "first_seen": "2026-12-27",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/vessy/rosset-immobilier-geneve-vaud-fribourg-siege-social-46/appartement-4-pieces-1er-etage-ascenseur-1634623",
 "price": 3600.0
+},
+"7591f645ae19354a": {
+"first_seen": "2026-12-28",
+"url": "https://flatfox.ch/en/flat/chemin-des-fraisiers-19-1212-grand-lancy/86660049/",
+"price": 2750.0
+},
+"775ff06fcb88edd6": {
+"first_seen": "2026-12-28",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/bellevue/comptoir-immobilier-geneve-29/bel-appartement-site-les-hauts-chateau-1635090",
+"price": 2695.0
 }
 }
