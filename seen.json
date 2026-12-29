@@ -1,44 +1,4 @@
 {
-"4049fae8d4ebc362": {
-"first_seen": "2026-08-31",
-"url": "https://flatfox.ch/en/flat/1209-geneve/86321885/",
-"price": 2920.0
-},
-"b4533c45b6f8b68e": {
-"first_seen": "2026-08-31",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/luxity-2238/appartement-centre-ville-1563989",
-"price": 3500.0
-},
-"80adf7c9baacaae5": {
-"first_seen": "2026-08-31",
-"url": "https://flatfox.ch/en/flat/1252-meinier/86320121/",
-"price": 2500.0
-},
-"0e32d8879c1b6c53": {
-"first_seen": "2026-08-31",
-"url": "https://flatfox.ch/en/flat/1224-chene-bougeries/86297360/",
-"price": 3318.0
-},
-"97d7c3986a8caa25": {
-"first_seen": "2026-08-31",
-"url": "https://flatfox.ch/en/flat/chatelaine-1219-chatelaine/86320188/",
-"price": 2168.0
-},
-"2fea8e049d3ea3e9": {
-"first_seen": "2026-08-31",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/imro-immobiliere-romande-381/magnifique-appartement-caractere-coeur-geneve-1562261",
-"price": 2490.0
-},
-"a9081e62ef1d5edd": {
-"first_seen": "2026-08-31",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/spg-locations-generales-490/appartement-geneve-1561657",
-"price": 2490.0
-},
-"e6146518363b1206": {
-"first_seen": "2026-08-31",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/onex/rosset-immobilier-geneve-vaud-fribourg-siege-social-46/logement-subventionne-hlm-cooperative-appartement-5-pieces-rez-jardin-immeuble-ascenseur-1562194",
-"price": 1567.0
-},
 "45a03fc818bb0950": {
 "first_seen": "2026-09-01",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/brampton-trade-real-estate-809/attractive-one-bedroom-apartment-2-rooms-for-rent-1562323",
@@ -7488,5 +7448,20 @@
 "first_seen": "2026-12-28",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/bellevue/comptoir-immobilier-geneve-29/bel-appartement-site-les-hauts-chateau-1635090",
 "price": 2695.0
+},
+"98b8b3d3e59c7cb8": {
+"first_seen": "2026-12-29",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/luxity-2238/appartement-lumineux-terrasses-piscine-toit-1636380",
+"price": 3900.0
+},
+"2f0b6693467a3124": {
+"first_seen": "2026-12-29",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/lauen-lauri-3157/magnifique-appartement-5-pieces-vue-lac-geneve-eaux-vives-reprise-bail-1636395",
+"price": 4000.0
+},
+"cb18cdd4bcbdc2a9": {
+"first_seen": "2026-12-29",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/grand-saconnex/lauen-lauri-3157/superbe-appartement-lumineux-5-pieces-98-m-balcon-grand-saconnex-reprise-bail-1636257",
+"price": 3900.0
 }
 }
