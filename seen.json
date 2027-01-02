@@ -1,59 +1,4 @@
 {
-"2d2ce782bc67fbf2": {
-"first_seen": "2026-09-04",
-"url": "https://flatfox.ch/en/flat/chemin-de-la-graviere-55a-1225-chene-bourg/86335088/",
-"price": 3281.0
-},
-"5ef55dc551dba12a": {
-"first_seen": "2026-09-04",
-"url": "https://flatfox.ch/en/flat/1226-thonex/86334373/",
-"price": 2400.0
-},
-"8b2f4c078d3bd8d5": {
-"first_seen": "2026-09-04",
-"url": "https://flatfox.ch/en/flat/veyrier-1255-veyrier/86332653/",
-"price": 3990.0
-},
-"a683e00e33c7a1c8": {
-"first_seen": "2026-09-04",
-"url": "https://flatfox.ch/en/flat/1228-plan-les-ouates/86334030/",
-"price": 3500.0
-},
-"ffb8bd0ff4336232": {
-"first_seen": "2026-09-04",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/insky-immobilier-2440/exclusivite-appartement-4-pieces-situe-quartier-carouge-1566825",
-"price": 1872.0
-},
-"e81f78c57399ba97": {
-"first_seen": "2026-09-04",
-"url": "https://flatfox.ch/en/flat/chavannes-de-bogis-1279-bogis-bossey/86332670/",
-"price": 3600.0
-},
-"c28bf5553aaabaf6": {
-"first_seen": "2026-09-04",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/moser-vernet-cie-location-gerance-352/eaux-vives-rue-terrassiere-25-75-1566569",
-"price": 2700.0
-},
-"03fc395287d30ec1": {
-"first_seen": "2026-09-04",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/vernier/regie-centre-366/appartement-5-pieces-vernier-1567150",
-"price": 1955.0
-},
-"6161ba86e070e14c": {
-"first_seen": "2026-09-04",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/comptoir-immobilier-geneve-29/appartement-traversant-balcon-louer-champel-1567323",
-"price": 3400.0
-},
-"f0eae2adacfbfc7a": {
-"first_seen": "2026-09-04",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/carouge-ge/gerofinance-regie-rhone-location-prestige-504/4-pieces-charme-plein-cur-carouge-1566516",
-"price": 3500.0
-},
-"c7aba96c1a246846": {
-"first_seen": "2026-09-04",
-"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/vesenaz/comptoir-immobilier-geneve-29/appartement-spacieux-lumineux-coeur-vesenaz-1566853",
-"price": 3950.0
-},
 "ea83f6d0366ff21a": {
 "first_seen": "2026-09-05",
 "url": "https://flatfox.ch/en/flat/rue-dancet-1bis-1205-geneve/86339055/",
@@ -7273,5 +7218,20 @@
 "first_seen": "2027-01-01",
 "url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/am-properties-2726/superbe-5-pieces-traversant-deux-balcons-champel-1636022",
 "price": 3302.0
+},
+"4becf48f163ec086": {
+"first_seen": "2027-01-02",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/am-properties-2726/louer-geneve-quai-seujet-18-terrasse-vue-panoramique-1636014",
+"price": 3200.0
+},
+"9c90f670522dae61": {
+"first_seen": "2027-01-02",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/leonard-properties-633/superbe-appartement-renove-coeur-vieille-ville-1636206",
+"price": 3200.0
+},
+"9391bbe8f1039d43": {
+"first_seen": "2027-01-02",
+"url": "https://www.immobilier.ch/fr/louer/appartement/geneve/geneve/regimo-lausanne-865/louer-sans-caution-appartement-sous-combles-lumineux-spacieux-1565369",
+"price": 3300.0
 }
 }
